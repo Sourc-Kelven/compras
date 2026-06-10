@@ -5,6 +5,7 @@ let compras = []
 function adicionarCompra(){
     let mensagem = document.getElementById("mensagem")
     
+    let mensagemRemocao = "O item foi removido da lista"
     let mensagemSucesso = "Compra adicionada"
     let mensagemErro = "Compra nao adicionada"
     

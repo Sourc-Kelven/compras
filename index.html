@@ -4,13 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <title>compras</title>
 </head>
 <body>
+    <div class="header">
+        <img src="/img/Larkef x Rareblocks _ Logo #38 1.svg" alt="">
+        <p>CompraLogo</p>
+    </div>
+
     <div>
-        <h1>Compras</h1>
-        <input type="text"  id="inputCompras" placeholder="e.g eggs">
-        <button onclick="adicionarCompra()">Submeter</button>
+        <h1>Compras da semana</h1>
+        <div>
+            <input type="text"  id="inputCompras" placeholder="e.g eggs">
+            <button onclick="adicionarCompra()">Adicionar item</button>
+        </div>
         <p id="mensagem"></p>
         <ul id="listaCompras"></ul>
     </div>
