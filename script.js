@@ -33,6 +33,7 @@ function renderizarCompras(){
         
         let botaoRemove = document.createElement("button")
         novaCompra.appendChild(botaoRemove)
+        botaoRemove.classList.add("remover") 
         botaoRemove.textContent = "Remover Compra"
         botaoRemove.onclick= () => removerCompra(i)
         

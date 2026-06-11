@@ -5,6 +5,7 @@
 }
 
 :root{
+
     --background-primary: #f4f5fb;
     --background-secondary: #ffffff;
 
@@ -43,5 +44,73 @@
     --link-line-height: 16px;
     --link-font-weight: 500;
 
-
+    font-family: "Inter", sans-serif;
 }
+
+body{
+    background-color: var(--background-primary);
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 25px;
+}
+
+.header p{
+    color: var(--content-secondary);
+    font-weight: var(--title-font-weight);
+    font-size: var(--title-font-size);
+}
+
+.container{
+    margin-top: 9.9rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container h1{
+    padding-left: 0;
+    color: var(--content-primary);
+    font-size: var(--title-font-size);
+    padding-bottom: 2.75rem;
+}
+
+.inputButton{
+    display: flex;
+    margin-bottom: 2.5rem;
+}
+
+.inputButton input{
+    height: 2.75rem;
+    width: 28.1875rem;
+    border-radius: 12px;
+    margin-right: 1rem;
+    outline-color: var(--border-primary);
+    background-color: var(--background-secondary);
+    border: 2px solid;
+    border-color: var(--border-hover);
+}
+
+input::placeholder{
+    color: var(--content-tertiary);
+    padding-left: 1.125rem;
+    font-size: var(--paragraph-font-size);
+}
+
+.inputButton button{
+    font-size: var(--label-font-size);
+    color: var(--always-white);
+    background-color: var(--color-brand);
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: none;
+}
+
+ul{
+    
+}
+
