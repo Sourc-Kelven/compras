@@ -16,13 +16,17 @@
     </div>
 
     <div class="container">
-        <h1>Compras da semana</h1>
+        <div class="title">
+            <h1>Compras da semana</h1>
+        </div>
         <div class="inputButton">
             <input type="text"  id="inputCompras" placeholder="Adicione um novo item">
             <button onclick="adicionarCompra()">Adicionar item</button>
         </div>
         <p id="mensagem"></p>
-        <ul id="listaCompras"></ul>
+        <ul id="listaCompras">
+            <div class="acoes"></div>
+        </ul>
     </div>
 
     <script src="script.js"></script>

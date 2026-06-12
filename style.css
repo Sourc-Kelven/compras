@@ -65,18 +65,23 @@ body{
 }
 
 .container{
-    margin-top: 9.9rem;
+    /* width: 28.1875rem; */
+    /* max-width: 1200px; */
+    margin: 0 auto;
+    margin-top: 5rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
+
 .container h1{
-    padding-left: 0;
+    /* align-content: flex-start; */
     color: var(--content-primary);
     font-size: var(--title-font-size);
     padding-bottom: 2.75rem;
+    /* align-self: flex-start; */
 }
 
 .inputButton{
@@ -95,6 +100,11 @@ body{
     border-color: var(--border-hover);
 }
 
+input{
+    font-size: var(--paragraph-font-size);
+    
+}
+
 input::placeholder{
     color: var(--content-tertiary);
     padding-left: 1.125rem;
@@ -102,15 +112,60 @@ input::placeholder{
 }
 
 .inputButton button{
+    width: 10rem;
     font-size: var(--label-font-size);
     color: var(--always-white);
     background-color: var(--color-brand);
-    padding: 12px 24px;
+    padding: 12px 24px; 
     border-radius: 12px;
     border: none;
 }
 
-ul{
-    
+.inputText{
+    padding-left: 1rem;
 }
 
+
+ul{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.novaCompra span{
+    margin-right: auto;
+}
+
+.novaCompra{
+    display: flex;
+    align-items: center;
+    background-color: var(--background-secondary);
+    list-style: none;
+    font-size: var(--paragraph-font-size);
+    padding-left: 2.5rem;
+    padding-right: .5rem;
+    width: 39.1875rem;
+    height: 3.0625rem;
+    border-radius: 5px;
+}
+
+.novaCompra .remover{
+    width: 5rem;
+    font-size: var(--paragraph-font-size);
+    color: var(--always-white);
+    background-color: var(--color-brand);
+    padding: 4px 10px; 
+    border-radius: 5px;
+    border: none;
+}
+
+.novaCompra .editar{
+    width: 5rem;
+    font-size: var(--paragraph-font-size);
+    color: var(--always-white);
+    background-color: var(--color-brand);
+    padding: 4px 10px; 
+    border-radius: 5px;
+    border: none;
+    margin-left: 1rem;
+}

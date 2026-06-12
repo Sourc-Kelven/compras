@@ -13,13 +13,15 @@ function adicionarCompra(){
     let compra = inputCompras.value.trim()
 
 
-    if(compra.trim() === ""){
-        mensagem.textContent = mensagemErro
-    }else{
-        mensagem.textContent = mensagemSucesso
-        compras.push(compra)
-        renderizarCompras() 
-    }
+    // if(compra.trim() === ""){
+    //     mensagem.textContent = mensagemErro
+    // }else{
+    //     // mensagem.textContent = mensagemSucesso
+    //     compras.push(compra)
+    //     renderizarCompras() 
+    // }
+    compras.push(compra)
+    renderizarCompras()
 
     inputCompras.value = ""
 }
@@ -29,20 +31,27 @@ function renderizarCompras(){
     listaCompras.innerHTML = ""
     for(let i=0; i < compras.length; i++){
         let novaCompra = document.createElement("li")
-        novaCompra.textContent = compras[i]
+        novaCompra.classList.add("novaCompra")
+        
+        let textoCompra = document.createElement("span")
+        textoCompra.textContent = compras[i]
+        novaCompra.appendChild(textoCompra)
         
         let botaoRemove = document.createElement("button")
         novaCompra.appendChild(botaoRemove)
         botaoRemove.classList.add("remover") 
-        botaoRemove.textContent = "Remover Compra"
+        botaoRemove.textContent = "Remover"
         botaoRemove.onclick= () => removerCompra(i)
+        
+        
+        let botaoEdite = document.createElement("button")
+        botaoEdite.classList.add("editar")
+        novaCompra.appendChild(botaoEdite)
+        botaoEdite.textContent = "Editar"
+        botaoEdite.onclick = () => editarCompra(i)
         
         listaCompras.appendChild(novaCompra)
 
-        let botaoEdite = document.createElement("button")
-        novaCompra.appendChild(botaoEdite)
-        botaoEdite.textContent = "Editar compra"
-        botaoEdite.onclick = () => editarCompra(i)
     }
 }
 
